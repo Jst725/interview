@@ -15,8 +15,8 @@ import java.nio.file.Path;
 
 public class Main {
 
-    private static final String SUPABASE_URL = "https:";
-    private static final String SUPABASE_KEY = "ANON_KEY";
+    private static final String SUPABASE_URL = "https://geodrboejgcxikjetlhe.supabase.co";
+    private static final String SUPABASE_KEY = "sb_publishable_5Fb4NFOkvI5yHujEDaxR4A_Hrvul2EO";
     private static final String TABLE_ENDPOINT = SUPABASE_URL + "/rest/v1/records";
 
     private static final HttpClient httpClient = HttpClient.newHttpClient();
